@@ -8,7 +8,7 @@
 <title>ぽよたま</title>
 <link rel="icon" href="assets/chars/egg/normal.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/chars/egg/normal.svg">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 <div id="app">
@@ -79,8 +79,16 @@
   <div class="modal-body" id="modalBody"></div>
 </div>
 
-<script src="data/characters.js"></script>
-<script src="js/engine.js"></script>
-<script src="js/app.js"></script>
+<!-- エラーが出たら画面下に表示（スマホでの原因調査用） -->
+<script>
+  window.addEventListener('error', function (e) {
+    var box = document.getElementById('err');
+    if (!box) { box = document.createElement('div'); box.id = 'err'; document.body.appendChild(box); }
+    box.textContent = 'エラー: ' + (e.message || e) + (e.filename ? '\n' + e.filename.split('/').pop() + ':' + e.lineno : '');
+  });
+</script>
+<script src="data/characters.js?v=3"></script>
+<script src="js/engine.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
 </body>
 </html>

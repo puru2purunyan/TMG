@@ -8,8 +8,12 @@
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
   font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","BIZ UDPGothic","Meiryo",system-ui,sans-serif;
   overscroll-behavior:none;user-select:none;-webkit-user-select:none}
-img{-webkit-user-drag:none;user-select:none}
-button{font:inherit;color:inherit}
+/* スマホ：ダブルタップ拡大を無効にして、連続タップを確実に拾う */
+html,body,button,.pet-wrap,.scene{touch-action:manipulation}
+img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
+button{font:inherit;color:inherit;touch-action:manipulation}
+.pet,.need,.talk,.hint,.scene .bg{pointer-events:none}
+#err{position:fixed;left:8px;right:8px;bottom:8px;z-index:99;background:#ff5a6e;color:#fff;font-size:12px;padding:8px 10px;border-radius:10px;white-space:pre-wrap;word-break:break-all}
 [hidden]{display:none !important}
 
 #app{max-width:480px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;
