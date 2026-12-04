@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<style>
+.bob{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.eye{animation:blink 4.2s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
+.tail{animation:wag 1.8s ease-in-out infinite}
+@keyframes wag{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+.tw{animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+.zz{animation:zz 2.4s ease-in-out infinite}
+@keyframes zz{0%{opacity:0;transform:translate(0,6px)}40%{opacity:1}100%{opacity:0;transform:translate(6px,-8px)}}
+.hop{animation:hop .9s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-10px)}60%{transform:translateY(-10px)}}
+.chew{animation:chew .5s ease-in-out infinite}
+@keyframes chew{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.96)}}
+.droop{animation:droop 4s ease-in-out infinite}
+@keyframes droop{0%,100%{transform:translateY(2px)}50%{transform:translateY(4px)}}
+.shiver{animation:shiver .25s linear infinite}
+@keyframes shiver{0%,100%{transform:translateX(0)}25%{transform:translateX(-1.5px)}75%{transform:translateX(1.5px)}}
+.stomp{animation:stomp .6s ease-in-out infinite}
+@keyframes stomp{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+.pop{animation:pop 1.6s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.12)}}
+.rock{animation:rock 3s ease-in-out infinite}
+@keyframes rock{0%,70%,100%{transform:rotate(0)}76%{transform:rotate(-5deg)}82%{transform:rotate(5deg)}88%{transform:rotate(-3deg)}94%{transform:rotate(2deg)}}
+</style>
+<ellipse cx="100" cy="190" rx="43.8" ry="6" fill="#000" opacity=".12"/>
+<g class="stomp" style="transform-origin:100px 188px">
+
+<g class="tail" style="transform-origin:124.5px 163.5px"><clipPath id="tc"><path d="M124.5 167C170 172.3 171.8 114.5 147.3 106.8C143.8 132 135 149.5 124.5 167Z"/></clipPath><path d="M124.5 167C170 172.3 171.8 114.5 147.3 106.8C143.8 132 135 149.5 124.5 167Z" fill="#f59d4f"/><ellipse clip-path="url(#tc)" cx="150.8" cy="109.3" rx="17.5" ry="15.8" fill="#fff4e4"/><path d="M124.5 167C170 172.3 171.8 114.5 147.3 106.8C143.8 132 135 149.5 124.5 167Z" fill="none" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<ellipse cx="85.3" cy="178.6" rx="10.5" ry="6" fill="#f59d4f" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="114.7" cy="178.6" rx="10.5" ry="6" fill="#f59d4f" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<clipPath id="bc"><ellipse cx="100" cy="146" rx="35" ry="35"/></clipPath><ellipse cx="100" cy="146" rx="35" ry="35" fill="#f59d4f"/><g clip-path="url(#bc)"><ellipse cx="100" cy="152.3" rx="22.4" ry="25.2" fill="#fff4e4"/></g><ellipse cx="100" cy="146" rx="35" ry="35" fill="none" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+<ellipse transform="rotate(30 68.5 144.3)" cx="68.5" cy="144.3" rx="7" ry="10.5" fill="#f59d4f" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse transform="rotate(-30 131.5 144.3)" cx="131.5" cy="144.3" rx="7" ry="10.5" fill="#f59d4f" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58.2 79.9L64.7 27.8L94.3 50.7Z" fill="#f59d4f" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M62.6 44.4L64.7 27.8L74.2 35.1Z" fill="#5a3420" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M65.3 66.3L68.6 40.3L83.3 51.8Z" fill="#fff4e4"/>
+<path d="M141.8 79.9L135.3 27.8L105.7 50.7Z" fill="#f59d4f" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M137.4 44.4L135.3 27.8L125.8 35.1Z" fill="#5a3420" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M134.7 66.3L131.4 40.3L116.7 51.8Z" fill="#fff4e4"/>
+<clipPath id="hc"><ellipse cx="100" cy="86" rx="45.1" ry="41"/></clipPath><ellipse cx="100" cy="86" rx="45.1" ry="41" fill="#f59d4f"/><g clip-path="url(#hc)"><ellipse cx="80.3" cy="109.8" rx="25.4" ry="17.2" fill="#fff4e4"/><ellipse cx="119.7" cy="109.8" rx="25.4" ry="17.2" fill="#fff4e4"/></g><ellipse cx="100" cy="86" rx="45.1" ry="41" fill="none" stroke="#8a4a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="eye" style="transform-origin:82.8px 90.9px"><ellipse cx="82.8" cy="90.9" rx="5.3" ry="6.1" fill="#3a2a24"/><circle cx="81.2" cy="88.9" r="2.2" fill="#ffffff"/><circle cx="84.8" cy="93.2" r="1" fill="#ffffff"/></g><g class="eye" style="transform-origin:117.2px 90.9px"><ellipse cx="117.2" cy="90.9" rx="5.3" ry="6.1" fill="#3a2a24"/><circle cx="115.6" cy="88.9" r="2.2" fill="#ffffff"/><circle cx="119.2" cy="93.2" r="1" fill="#ffffff"/></g><path d="M88.6 82.1L78 78.4" stroke="#3a2a24" stroke-width="2.6" stroke-linecap="round"/><path d="M111.4 82.1L122 78.4" stroke="#3a2a24" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="71.3" cy="102.4" rx="6.6" ry="4.1" fill="#ff5a6e" opacity="0.8"/><ellipse cx="128.7" cy="102.4" rx="6.6" ry="4.1" fill="#ff5a6e" opacity="0.8"/><ellipse cx="100" cy="99.9" rx="4.5" ry="3.1" fill="#3a2a24"/><ellipse cx="98.8" cy="98.9" rx="1.4" ry="0.8" fill="#fff" opacity=".8"/><path d="M100 102.8v2.1" stroke="#3a2a24" stroke-width="2.2" stroke-linecap="round"/><path d="M93.7 110.3Q100 103.5 106.3 110.3" fill="none" stroke="#3a2a24" stroke-width="2.4" stroke-linecap="round"/>
+
+
+
+</g>
+<g class="pop" style="transform-origin:139px 51.2px" stroke="#ff4d5e" stroke-width="3.4" fill="none" stroke-linecap="round"><path d="M131 49.2q6 0 6 -6"/><path d="M141 43.2q0 6 6 6"/><path d="M147 53.2q-6 0 -6 6"/><path d="M137 59.2q0 -6 -6 -6"/></g>
+<g fill="#e6e6ee" stroke="#a8a8b8" stroke-width="1.6"><circle class="zz" cx="50.8" cy="49.1" r="5"/><circle class="zz" style="animation-delay:.6s" cx="44.7" cy="38.9" r="3.5"/></g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<style>
+.bob{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.eye{animation:blink 4.2s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
+.tail{animation:wag 1.8s ease-in-out infinite}
+@keyframes wag{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+.tw{animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+.zz{animation:zz 2.4s ease-in-out infinite}
+@keyframes zz{0%{opacity:0;transform:translate(0,6px)}40%{opacity:1}100%{opacity:0;transform:translate(6px,-8px)}}
+.hop{animation:hop .9s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-10px)}60%{transform:translateY(-10px)}}
+.chew{animation:chew .5s ease-in-out infinite}
+@keyframes chew{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.96)}}
+.droop{animation:droop 4s ease-in-out infinite}
+@keyframes droop{0%,100%{transform:translateY(2px)}50%{transform:translateY(4px)}}
+.shiver{animation:shiver .25s linear infinite}
+@keyframes shiver{0%,100%{transform:translateX(0)}25%{transform:translateX(-1.5px)}75%{transform:translateX(1.5px)}}
+.stomp{animation:stomp .6s ease-in-out infinite}
+@keyframes stomp{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+.pop{animation:pop 1.6s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.12)}}
+.rock{animation:rock 3s ease-in-out infinite}
+@keyframes rock{0%,70%,100%{transform:rotate(0)}76%{transform:rotate(-5deg)}82%{transform:rotate(5deg)}88%{transform:rotate(-3deg)}94%{transform:rotate(2deg)}}
+</style>
+<ellipse cx="100" cy="190" rx="47.3" ry="6" fill="#000" opacity=".12"/>
+<g class="hop" style="transform-origin:100px 188px">
+
+
+<ellipse transform="rotate(-28 88.7 179.3)" cx="88.7" cy="179.3" rx="12.1" ry="4.6" fill="#eef3f9" stroke="#7f8ca6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse transform="rotate(28 111.3 179.3)" cx="111.3" cy="179.3" rx="12.1" ry="4.6" fill="#eef3f9" stroke="#7f8ca6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<clipPath id="bc"><ellipse cx="100" cy="146" rx="37.8" ry="35"/></clipPath><ellipse cx="100" cy="146" rx="37.8" ry="35" fill="#eef3f9"/><g clip-path="url(#bc)"><ellipse cx="100" cy="152.3" rx="24.2" ry="25.2" fill="#ffffff"/><circle cx="73.5" cy="146" r="3" fill="#c9d4e4"/><circle cx="128.4" cy="135.5" r="2.5" fill="#c9d4e4"/><circle cx="123.4" cy="158.3" r="3.4" fill="#c9d4e4"/></g><ellipse cx="100" cy="146" rx="37.8" ry="35" fill="none" stroke="#7f8ca6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+<ellipse transform="rotate(22 66 144.3)" cx="66" cy="144.3" rx="6.4" ry="16.8" fill="#eef3f9" stroke="#7f8ca6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><ellipse transform="rotate(-22 134 144.3)" cx="134" cy="144.3" rx="6.4" ry="16.8" fill="#eef3f9" stroke="#7f8ca6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+<clipPath id="hc"><ellipse cx="100" cy="86" rx="45.1" ry="41"/></clipPath><ellipse cx="100" cy="86" rx="45.1" ry="41" fill="#eef3f9"/><g clip-path="url(#hc)"><circle cx="77.5" cy="63.5" r="3" fill="#c9d4e4"/><circle cx="108.2" cy="55.3" r="2.5" fill="#c9d4e4"/><circle cx="128.7" cy="71.7" r="3" fill="#c9d4e4"/></g><ellipse cx="100" cy="86" rx="45.1" ry="41" fill="none" stroke="#7f8ca6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77.5 92.5q5.3 -7.5 10.7 0" fill="none" stroke="#3a2a24" stroke-width="3" stroke-linecap="round"/><path d="M111.9 92.5q5.3 -7.5 10.7 0" fill="none" stroke="#3a2a24" stroke-width="3" stroke-linecap="round"/><ellipse cx="71.3" cy="102.4" rx="6.6" ry="4.1" fill="#ff8fa3" opacity="0.8"/><ellipse cx="128.7" cy="102.4" rx="6.6" ry="4.1" fill="#ff8fa3" opacity="0.8"/><circle cx="95.5" cy="104" r="5.3" fill="#ffffff" stroke="#7f8ca6" stroke-width="1.6"/><circle cx="104.5" cy="104" r="5.3" fill="#ffffff" stroke="#7f8ca6" stroke-width="1.6"/><ellipse cx="100" cy="99.1" rx="3.7" ry="2.7" fill="#3a2a24"/><circle cx="95.1" cy="104" r="1" fill="#7f8ca6"/><circle cx="93" cy="105.7" r="1" fill="#7f8ca6"/><circle cx="104.9" cy="104" r="1" fill="#7f8ca6"/><circle cx="107" cy="105.7" r="1" fill="#7f8ca6"/><path d="M93.9 110.6Q100 120.7 106.1 110.6Z" fill="#c9505f" stroke="#3a2a24" stroke-width="2.2" stroke-linejoin="round"/><path d="M97 114.7q3 -2.4 6.1 0q-3 3 -6.1 0z" fill="#ff8a9a"/>
+
+
+
+</g>
+<path class="pop" style="transform-origin:44.7px 57.3px" d="M44.7 65.4C32.9 57.3 38.4 49.2 44.7 55.5C50.9 49.2 56.4 57.3 44.7 65.4Z" fill="#ff7a9a" stroke="#c4466a" stroke-width="1.6" stroke-linejoin="round"/><path class="pop" style="transform-origin:157.4px 47.1px" d="M157.4 53.4C148.3 47.1 152.5 40.8 157.4 45.7C162.3 40.8 166.5 47.1 157.4 53.4Z" fill="#ffb0c4" stroke="#c4466a" stroke-width="1.6" stroke-linejoin="round"/><path class="tw" d="M149.2 89.2Q149.2 94.2 154.2 94.2Q149.2 94.2 149.2 99.2Q149.2 94.2 144.2 94.2Q149.2 94.2 149.2 89.2Z" fill="#ffd54a"/>
+</svg>
