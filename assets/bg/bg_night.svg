@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" preserveAspectRatio="xMidYMid slice">
+<style>
+.bob{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.eye{animation:blink 4.2s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
+.tail{animation:wag 1.8s ease-in-out infinite}
+@keyframes wag{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}
+.tw{animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}
+.zz{animation:zz 2.4s ease-in-out infinite}
+@keyframes zz{0%{opacity:0;transform:translate(0,6px)}40%{opacity:1}100%{opacity:0;transform:translate(6px,-8px)}}
+.hop{animation:hop .9s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-10px)}60%{transform:translateY(-10px)}}
+.chew{animation:chew .5s ease-in-out infinite}
+@keyframes chew{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.96)}}
+.droop{animation:droop 4s ease-in-out infinite}
+@keyframes droop{0%,100%{transform:translateY(2px)}50%{transform:translateY(4px)}}
+.shiver{animation:shiver .25s linear infinite}
+@keyframes shiver{0%,100%{transform:translateX(0)}25%{transform:translateX(-1.5px)}75%{transform:translateX(1.5px)}}
+.stomp{animation:stomp .6s ease-in-out infinite}
+@keyframes stomp{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+.pop{animation:pop 1.6s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.12)}}
+.rock{animation:rock 3s ease-in-out infinite}
+@keyframes rock{0%,70%,100%{transform:rotate(0)}76%{transform:rotate(-5deg)}82%{transform:rotate(5deg)}88%{transform:rotate(-3deg)}94%{transform:rotate(2deg)}}
+</style>
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4e7a"/><stop offset="1" stop-color="#3a3d63"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2350"/><stop offset="1" stop-color="#3a3f80"/></linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="2.2" fill="#ffffff" opacity="0.08"/><circle cx="21" cy="21" r="2.2" fill="#ffffff" opacity="0.08"/></pattern>
+</defs>
+<rect width="360" height="480" fill="url(#wall)"/>
+<rect width="360" height="340" fill="url(#dots)"/>
+<!-- まど -->
+<rect x="112" y="62" width="156" height="128" rx="14" fill="url(#sky)" stroke="#c9a27a" stroke-width="7"/>
+<clipPath id="win"><rect x="112" y="62" width="156" height="128" rx="14"/></clipPath>
+<g clip-path="url(#win)"><path d="M222 96a18 18 0 1 0 14 28a14 14 0 1 1 -14 -28z" fill="#fff4b8"/><circle class="tw" style="animation-delay:0s" cx="140" cy="92" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.3s" cx="170" cy="130" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.6s" cx="200" cy="150" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:0.8999999999999999s" cx="150" cy="160" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:1.2s" cx="246" cy="160" r="2.2" fill="#fff"/><circle class="tw" style="animation-delay:1.5s" cx="186" cy="100" r="1.6" fill="#fff"/></g>
+<path d="M190 62v128M112 126h156" stroke="#c9a27a" stroke-width="6"/>
+<path d="M100 54q22 70 4 146h-14v-146z" fill="#8a7ab8" stroke="#5f5390" stroke-width="3" stroke-linejoin="round"/>
+<path d="M280 54q-22 70 -4 146h14v-146z" fill="#8a7ab8" stroke="#5f5390" stroke-width="3" stroke-linejoin="round"/>
+<rect x="84" y="48" width="212" height="10" rx="5" fill="#b07848"/>
+<!-- たな -->
+<rect x="20" y="210" width="70" height="8" rx="3" fill="#b07848"/>
+<rect x="28" y="190" width="12" height="20" rx="2" fill="#7ec8f0"/><rect x="42" y="186" width="10" height="24" rx="2" fill="#ffd27a"/><rect x="54" y="194" width="14" height="16" rx="2" fill="#a5d99a"/>
+<circle cx="78" cy="200" r="9" fill="#ffadc6"/>
+<!-- かべの時計っぽいかざり -->
+<circle cx="316" cy="96" r="22" fill="#fff8ea" stroke="#c9a27a" stroke-width="5"/><path d="M316 96v-12M316 96l8 5" stroke="#8a5a3c" stroke-width="3" stroke-linecap="round"/>
+<!-- ゆか -->
+<rect y="340" width="360" height="140" fill="#5b4f6e"/>
+<path d="M0 340h360" stroke="#3d3450" stroke-width="5"/>
+<path d="M60 345v135" stroke="#000" opacity=".05" stroke-width="3"/><path d="M140 345v135" stroke="#000" opacity=".05" stroke-width="3"/><path d="M220 345v135" stroke="#000" opacity=".05" stroke-width="3"/><path d="M300 345v135" stroke="#000" opacity=".05" stroke-width="3"/>
+<ellipse cx="180" cy="420" rx="130" ry="34" fill="#7a6aa8" opacity=".9"/>
+<ellipse cx="180" cy="420" rx="110" ry="25" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 7" opacity=".7"/>
+<!-- 植木ばち -->
+<path d="M18 340l6 -34h32l6 34z" fill="#e08a5a" stroke="#a85a3a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M40 306c-16 -10 -16 -34 -2 -40c0 16 6 24 2 40zM40 306c12 -14 30 -14 34 -4c-14 0 -22 6 -34 4zM40 306c-4 -20 6 -40 18 -42c-2 16 -10 30 -18 42z" fill="#7ccf6b" stroke="#3f8a3a" stroke-width="2.4" stroke-linejoin="round"/>
+<!-- ランプ -->
+<radialGradient id="lamp"><stop offset="0" stop-color="#ffe2a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient><circle cx="300" cy="300" r="110" fill="url(#lamp)"/>
+<path d="M300 340v-30" stroke="#8a6a5a" stroke-width="4"/><path d="M284 340h32" stroke="#8a6a5a" stroke-width="5" stroke-linecap="round"/>
+<path d="M286 312l6 -22h16l6 22z" fill="#ffe9a8" stroke="#c9a27a" stroke-width="3" stroke-linejoin="round"/>
+<rect width="360" height="480" fill="#1a1c40" opacity=".18"/>
+</svg>

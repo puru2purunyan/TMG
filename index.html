@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#fff3e3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>ぽよたま</title>
+<link rel="icon" href="assets/chars/egg/normal.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/chars/egg/normal.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ヘッダー -->
+  <header class="top">
+    <div class="gen" id="gen">第1世代</div>
+    <div class="who">
+      <div class="name" id="name">ふしぎなたまご</div>
+      <div class="stage" id="stage">たまご</div>
+    </div>
+    <div class="age" id="age"></div>
+  </header>
+
+  <!-- 育成エリア -->
+  <section class="scene" id="scene">
+    <img class="bg" id="bg" src="assets/bg/bg_day.svg" alt="">
+    <div class="poops" id="poops"></div>
+    <div class="pet-wrap" id="petWrap">
+      <div class="need" id="need" hidden><img alt=""></div>
+      <img class="pet" id="pet" src="assets/chars/egg/normal.svg" alt="">
+    </div>
+    <div class="fx" id="fx"></div>
+    <div class="talk" id="talk" hidden></div>
+    <div class="hint" id="hint" hidden></div>
+    <div class="farewell" id="farewell" hidden>
+      <p class="fw-title" id="fwTitle"></p>
+      <p class="fw-sub" id="fwSub"></p>
+      <button class="btn primary" id="nextEgg">つぎのたまごへ</button>
+    </div>
+  </section>
+
+  <!-- パラメータ -->
+  <section class="stats" id="stats">
+    <div class="stat" data-k="full"><img src="assets/icons/icon_meal.svg" alt=""><span>まんぷく</span><div class="bar"><i></i></div></div>
+    <div class="stat" data-k="clean"><img src="assets/icons/icon_shower.svg" alt=""><span>せいけつ</span><div class="bar"><i></i></div></div>
+    <div class="stat" data-k="fun"><img src="assets/icons/icon_ball.svg" alt=""><span>テンション</span><div class="bar"><i></i></div></div>
+  </section>
+
+  <!-- お世話ボタン -->
+  <nav class="actions" id="actions">
+    <button data-menu="food"><img src="assets/icons/icon_meal.svg" alt=""><span>ごはん</span></button>
+    <button data-menu="bath"><img src="assets/icons/icon_bath.svg" alt=""><span>おふろ</span></button>
+    <button data-menu="toy"><img src="assets/icons/icon_ball.svg" alt=""><span>あそぶ</span></button>
+    <button data-act="clean"><img src="assets/icons/icon_clean.svg" alt=""><span>おそうじ</span></button>
+    <button data-act="medicine"><img src="assets/icons/icon_medicine.svg" alt=""><span>くすり</span></button>
+    <button data-act="records"><img src="assets/icons/icon_record.svg" alt=""><span>きろく</span></button>
+  </nav>
+
+  <div class="debug" id="debug" hidden>
+    <b>DEBUG</b>
+    <button data-skip="10">+10分</button><button data-skip="60">+1時間</button><button data-skip="360">+6時間</button><button data-skip="1440">+1日</button>
+    <button data-dbg="fill">全回復</button><button data-dbg="sick">病気</button><button data-dbg="poop">うんち</button><button data-dbg="kill">旅立ち</button>
+  </div>
+</div>
+
+<!-- サブメニュー -->
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-body">
+    <p class="sheet-title" id="sheetTitle"></p>
+    <div class="sheet-opts" id="sheetOpts"></div>
+    <button class="btn ghost" data-close>やめる</button>
+  </div>
+</div>
+
+<!-- モーダル -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-body" id="modalBody"></div>
+</div>
+
+<script src="data/characters.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
